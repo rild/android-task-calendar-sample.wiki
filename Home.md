@@ -11,6 +11,7 @@ CalenderViewの使い方の解説とか
 
 ## updateCalendar
 CalenderViewに「何かがある日」を登録できる
+[試しにやってみた部分](https://github.com/rild/android-task-calendar-sample/commit/2c49891c44ede385f0aa35b6ceab2b9e91d6c36c)
 
 ```
 // 変数を宣言する

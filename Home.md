@@ -11,6 +11,7 @@ CalenderViewの使い方の解説とか
 
 ## updateCalendar
 CalenderViewに「何かがある日」を登録できる
+
 [試しにやってみた部分](https://github.com/rild/android-task-calendar-sample/commit/2c49891c44ede385f0aa35b6ceab2b9e91d6c36c)
 
 ```
@@ -36,10 +37,12 @@ https://stackoverflow.com/questions/16499228/creating-java-date-object-from-year
 3. eventDaysに Date 型変数を登録
 
 で「カレンダーに日付を登録する」ができるはず
+
 HashSet<Date> eventDays は SharedPreferences とかなんか保存できるものに save しないと保存はされない
 
 ## setOnDayLongClickListener
 [もともと setEventHandler だったもの](https://github.com/rild/android-task-calendar-sample/commit/7be16827d7525e57c1b2672f776981f4d05c9215)
+
 OnClickListener とか OnItemClickListener とか既存のものと形式を揃えた
 
 ```
